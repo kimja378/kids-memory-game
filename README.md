@@ -9,6 +9,7 @@
 
 ```
 animal-game/index.html         동물 친구 탐험대 — 땅·바다 동물 18종의 생김새·사는 곳·먹이 퀴즈와 스티커 모으기 (아이 얼굴 사진 포함, 사진은 assets/images/animals·habitats 사용)
+wh-game/index.html             누가? 어디? 뭐 해? 왜? — 그림 7장으로 의문사 질문 연습, 단계·보기 수 선택 (한 파일, 아이 얼굴 사진 포함)
 word-game/                     우리 아이 어휘 탐험대 — 사물의 부분 이름·특징·기능 (index.html, 학습 데이터 words.js, 사진 photos/ — 넣는 법은 photos/README.md)
 home.html                      처음 화면 — 동화와 놀이를 카드로 골라 들어가는 메뉴
 index.html                     게임 (HTML/CSS/JS 한 파일)
@@ -25,6 +26,8 @@ storybooks/kongi.html          사회성 질문 동화 「콩이랑 같이 놀�
 storybooks/mart.html           사회성 질문 동화 「엄마랑 마트에 가요」 (한 파일, 아이 얼굴 사진 포함)
 storybooks/playground.html     사회성 질문 동화 「놀이터에서 사이좋게」 (한 파일, 아이 얼굴 사진 포함)
 storybooks/hospital.html       사회성 질문 동화 「씩씩하게 병원 가기」 (한 파일, 아이 얼굴 사진 포함)
+storybooks/birthday.html       사회성 질문 동화 「콩이의 생일 파티」 (한 파일, 아이 얼굴 사진 포함)
+storybooks/feelings.html       사회성 질문 동화 「마음을 말로 해요」 (한 파일, 아이 얼굴 사진 포함)
 photo_01.jpg ~ photo_20.jpg    예전 버전 사진 원본 (보관용, 현재는 assets/images 복사본 사용)
 ```
 
